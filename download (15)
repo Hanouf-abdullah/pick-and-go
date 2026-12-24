@@ -1,0 +1,11 @@
+node_modules
+.next
+.claude
+.env*
+.DS_Store
+AGENTS.md
+next-env.d.ts
+public/images/.gitkeep
+*.tsbuildinfo
+*.pem
+*.key

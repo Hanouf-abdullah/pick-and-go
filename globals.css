@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Pick & Go design system — Phase 2, section 1.4 */
+:root {
+  --teal: #1c6e6b;
+  --teal-dark: #155754;
+  --teal-darker: #0f4240;
+  --beige: #f5dec2;
+  --cream: #faf2e5;
+  --mint: #bfe3de;
+  --border: #bfcccc;
+  --ink: #000000;
+  --muted: #4d4d4d; /* darker than #666 for contrast (accessibility audit) */
+  --brown: #7a5c45;
+  --divider: #e0e0e0;
+  --danger: #b3261e;
+  --danger-soft: #fde7e5;
+  --success-soft: #e3f3ef;
+}
+
+@theme inline {
+  --color-teal: var(--teal);
+  --color-teal-dark: var(--teal-dark);
+  --color-teal-darker: var(--teal-darker);
+  --color-beige: var(--beige);
+  --color-cream: var(--cream);
+  --color-mint: var(--mint);
+  --color-line: var(--border);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brown: var(--brown);
+  --color-divider: var(--divider);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-success-soft: var(--success-soft);
+  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+html {
+  background: var(--cream);
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}

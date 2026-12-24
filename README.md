@@ -2,14 +2,8 @@
 
 Pre-order app for Umm Al-Qura University cafeterias (HCI 2011, Group 9).
 
-## Run
 
-```bash
-npm install
-npm run dev
-```
-
-Open http://localhost:3000.
+Open https://pick-and-go-team.vercel.app
 
 ## Demo behaviour
 
@@ -36,7 +30,7 @@ This is a front-end demo with no server. Login, verification and payment are
 simulated, and data in the browser can be edited by its owner. Do not enter a
 real password or real personal data.
 
-## Not built yet
+
 
 - Phase 3 adaptive UX: error and hesitation sensing, form simplification, friction log, automatic high-contrast mode.
 - Deployment, prompt log and HCI mapping table.

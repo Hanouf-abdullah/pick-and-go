@@ -3,7 +3,8 @@
 Pre-order app for Umm Al-Qura University cafeterias (HCI 2011, Group 9).
 
 
-Open https://pick-and-go-team.vercel.app
+website: https://pick-and-go-team.vercel.app
+Live Dashboard: https://pickgo-dashboard.vercel.app
 
 ## Demo behaviour
 
